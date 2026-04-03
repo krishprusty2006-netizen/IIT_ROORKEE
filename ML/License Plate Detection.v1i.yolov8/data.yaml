@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['license-plate']
+
+roboflow:
+  workspace: beginner-z9nrk
+  project: license-plate-detection-cmgpj-zw0y5
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/beginner-z9nrk/license-plate-detection-cmgpj-zw0y5/dataset/1
